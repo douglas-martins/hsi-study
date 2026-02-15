@@ -1,0 +1,16 @@
+[project]
+name = "hsi-study"
+version = "0.1.0"
+description = "Hyperspectral Image Classification: A Comparative Study of Machine Learning and Deep Learning Approaches"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "gdal>=3.12.2",
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.2.6",
+    "scikit-learn>=1.7.2",
+    "scipy>=1.15.3",
+    "seaborn>=0.13.2",
+    "tensorflow",
+]

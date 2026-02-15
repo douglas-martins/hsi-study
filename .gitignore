@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data files (downloaded from Kaggle)
+data/*.mat
+
+# Pre-trained models (too large for git)
+data/Test_T4_CNN3D_*/
+
+# Models (too large for git)
+steps/models/*.keras
+
+
+# Output files
+output/
+*.png
+*.jpg
+*.tif
+*.tiff
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
